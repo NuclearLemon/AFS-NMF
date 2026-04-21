@@ -1,0 +1,25 @@
+﻿SBI Dataset Instructions
+
+Due to size limitations, we cannot include the SBI dataset directly in this repository. Please download the full Scene Background Initialization (SBI) dataset from the official page:
+https://sbmi2015.na.icar.cnr.it/SBIdataset.html
+
+After downloading, place the `.zip` files directly under this project's `data` directory:
+`D:\Project\python\L2NMF\data\`
+
+Important notes:
+- Do not put the zip files inside an extra subfolder.
+- The code searches for zip files directly in the `data` directory.
+- The zip filenames should contain the scene names used by the code:
+  - `HighwayI`
+  - `HighwayII`
+  - `CAVIAR1`
+  - `CAVIAR2`
+- The ground-truth zip file should ideally contain one of these keywords in its name:
+  - `gt`
+  - `groundtruth`
+  - `background`
+  - `truebg`
+  - `bg`
+
+Once the files are in place, run:
+`python D:\Project\python\L2NMF\exp_sbi.py`
